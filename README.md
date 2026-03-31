@@ -45,3 +45,9 @@ Support strategic decision-making
 sales.pbix – Power BI file
 images/ – Dashboard screenshots
 
+Topics
+powerbi
+data-analytics
+dashboard
+sql
+business-intelligence
